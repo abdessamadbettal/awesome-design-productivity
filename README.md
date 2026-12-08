@@ -164,6 +164,7 @@ Discover hand-picked tools that save time, improve workflows, and help you build
 * **[MDN Web Docs](https://developer.mozilla.org/)** — The reference for web standards — HTML, CSS, JavaScript, and browser APIs.
 * **[roadmap.sh](https://roadmap.sh/)** — Community-built learning roadmaps for developer roles and technologies.
 * **[The Odin Project](https://www.theodinproject.com/)** — A free, open-source full-stack curriculum built around real projects.
+* **[JLPT Read](https://jlptread.com/words/furigana)** — Free no-login Japanese study toolkit and N5–N1 graded reader featuring an online furigana converter, KanjiVG stroke-order animations, printable PDF worksheets, and kana typing practice.
 
 ---
 
