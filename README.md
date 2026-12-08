@@ -132,6 +132,7 @@ Discover hand-picked tools that save time, improve workflows, and help you build
 * **[Squoosh](https://squoosh.app/)** — Compress and convert images with a live before/after comparison, from the Google Chrome team.
 * **[PDF24 Tools](https://tools.pdf24.org/)** — A free suite for merging, splitting, converting, and compressing PDFs.
 * **[Stirling PDF](https://stirlingpdf.io/)** — An open-source, self-hostable toolkit covering 50+ PDF operations.
+* **[MMGrid](https://mmgrid.com/)** — Free client-side printable graph paper, coordinate plane, and table generator (45 templates) exporting exact 1:1 scale vector PDFs (1–50 pages), 300 DPI PNGs, and SVGs with zero watermarks.
 
 ---
 
