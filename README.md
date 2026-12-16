@@ -62,6 +62,8 @@ Discover hand-picked tools that save time, improve workflows, and help you build
 * **[SVG Repo](https://www.svgrepo.com/)** — Download over 500,000+ free SVG vectors and icons for commercial use.
 
 ---
+* **[Offline GIF Editor](https://offlinegifeditor.com/)** — A 100% browser-local **animated GIF studio** to crop, compress (Discord 256 KB & Slack 128 KiB presets), remove backgrounds, merge, blur, and export GIF/WebP/APNG/MP4 with zero server uploads and zero watermarks.
+
 
 ## ✍️ Text & Typography
 *Writing assistants and text formatting utilities.*
