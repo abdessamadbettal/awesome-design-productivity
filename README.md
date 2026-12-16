@@ -173,6 +173,7 @@ Discover hand-picked tools that save time, improve workflows, and help you build
 * **[MeteoMaroc.net](https://meteomaroc.net/)** — **Weather forecasts for Morocco** with localized conditions through a fast, mobile-friendly interface.
 * **[Open-Meteo](https://open-meteo.com/)** — A free, open weather API with no key required for non-commercial use.
 * **[Windy](https://www.windy.com/)** — An interactive weather map with wind, rain, temperature, and radar layers.
+* **[Health Vietnam](https://healthvietnam.com/en/tools)** — 16 free, no-signup **health & clinical calculators** (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, ADAG HbA1c) and an evidence-based multilingual health reference.
 
 ---
 
