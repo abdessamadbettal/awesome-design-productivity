@@ -1,36 +1,42 @@
-# 🚀 Awesome Design & Productivity Tools
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# 🚀 Awesome Design & Productivity Tools [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated collection of the best **free** tools for designers, developers, creators, marketers, and productivity enthusiasts. No freemium, no paywalls, no forced sign-ups—just high-quality tools that save time and improve workflows.
+> Hand-picked free tools for designers, developers, creators, and marketers: code screenshots, resume builders, color palettes, typography, AI, SEO, and everyday utilities. Everything here is free to use or has a genuinely useful free tier, and most need no sign-up.
 
-Discover hand-picked tools that save time, improve workflows, and help you build better products—from code screenshots and resume builders to color palettes, typography, AI, SEO, and developer utilities.
+[![GitHub stars](https://img.shields.io/github/stars/abdessamadbettal/awesome-design-productivity?style=social)](https://github.com/abdessamadbettal/awesome-design-productivity/stargazers)
+[![Last commit](https://img.shields.io/github/last-commit/abdessamadbettal/awesome-design-productivity)](https://github.com/abdessamadbettal/awesome-design-productivity/commits/main)
+[![Link check](https://github.com/abdessamadbettal/awesome-design-productivity/actions/workflows/links.yml/badge.svg)](https://github.com/abdessamadbettal/awesome-design-productivity/actions/workflows/links.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-## ✨ What you'll find
+Every entry is reviewed against the [inclusion rules](CONTRIBUTING.md#what-gets-in), and links are checked automatically each week.
 
-* 💻 Developer & Webmaster Tools
-* 💼 Career & Business
-* 🎨 Design & Visual Assets
-* ✍️ Text & Typography
-* 🤖 AI Assistants
-* 🖼️ Free Stock Images
-* 🔒 Security & Encryption
-* 🧪 Data & Testing
-* 🕐 Time & Date
-* 📄 Files & PDF
-* 🔍 SEO & Analytics
-* 🕌 Islamic Tools
-* 📚 Learning & Education
-* 🌦️ Weather & Everyday
+⭐ **Star the repo to keep this list one click away.** It also helps other people find it.
+
+## Contents
+
+- [💻 Developer & Webmaster Tools](#-developer--webmaster-tools)
+- [💼 Career & Business](#-career--business)
+- [🎨 Design & Visual Assets](#-design--visual-assets)
+- [✍️ Text & Typography](#️-text--typography)
+- [🤖 AI Assistants](#-ai-assistants)
+- [🖼️ Free Stock Images](#️-free-stock-images)
+- [🔒 Security & Encryption](#-security--encryption)
+- [🧪 Data & Testing](#-data--testing)
+- [🕐 Time & Date](#-time--date)
+- [📄 Files & PDF](#-files--pdf)
+- [🔍 SEO & Analytics](#-seo--analytics)
+- [🕌 Islamic Tools](#-islamic-tools)
+- [📚 Learning & Education](#-learning--education)
+- [🌦️ Weather & Everyday](#️-weather--everyday)
 
 ---
 
 ## 💻 Developer & Webmaster Tools
 *Utilities for coding, formatting, and web development.*
 
-* **[Codeshot.io](https://codeshot.io/)** — A free **code to image generator**. Turn code snippets, terminal sessions, and logs into beautiful, high-resolution PNG/SVG screenshots. Runs 100% locally in your browser with no watermarks.
-* **[decoder.tools](https://decoder.tools/)** — A developer's **decoding multitool** with 90 decoders and parsers in one place: Base64, JWT, hex, URL, classical ciphers, X.509 certificates, packet headers and structured IDs.
-* **[favicon.tools](https://favicon.tools/)** — Generate a full **favicon set** from any image, emoji or text, convert an existing logo, or check what any live site serves. Exports `favicon.ico`, Apple touch icons and the ready HTML snippet.
-* **[Slugme.io](https://slugme.io/)** — An instant, client-side **URL slug generator**. Paste any title to instantly strip special characters and generate clean, SEO-friendly permalinks.
+* **[Codeshot.io](https://codeshot.io/)** — Turn code snippets, terminal sessions, and logs into high-resolution PNG/SVG images, rendered in your browser.
+* **[decoder.tools](https://decoder.tools/)** — Decoders and parsers for Base64, JWT, hex, URLs, X.509 certificates, and classical ciphers.
+* **[favicon.tools](https://favicon.tools/)** — Generate a full favicon set and HTML snippet from an image, emoji, or text, or audit a live site.
+* **[Slugme.io](https://slugme.io/)** — Paste a title and get a clean, SEO-friendly URL slug, generated in your browser.
 * **[Regex101](https://regex101.com/)** — Interactive regular expression tester with real-time explanations and debugging.
 * **[JSON Formatter](https://jsonformatter.org/)** — Format, validate, and beautify JSON data securely in the browser.
 * **[Transform.tools](https://transform.tools/)** — Convert between dozens of programming formats (JSON to TS, SVG to JSX, etc.).
@@ -42,20 +48,19 @@ Discover hand-picked tools that save time, improve workflows, and help you build
 ## 💼 Career & Business
 *Tools for personal branding and professional networking.*
 
-* **[Cviya.com](https://cviya.com/)** — A 100% free, ATS-friendly **AI resume builder**. Generate a professional CV in minutes with AI-assisted writing and download a clean PDF with zero watermarks.
-* **[CarteVisite.io](https://cartevisite.io/)** — A free online **business card generator** (créer une carte de visite en ligne). Design professional, double-sided cards in your browser and export print-ready HD files.
-* **[QrFast.io](https://qrfast.io/)** — A fast, privacy-focused **free QR code generator**. Create custom QR codes for URLs, WiFi, or vCards and download as vector SVG or PNG instantly. See the [QR Code Engineering Guide](https://github.com/abdessamadbettal/qr-code-engineering-guide) for how it's built under the hood.
-* **[Nutilz CD Calculator](https://nutilz.com/cd-calculator)** — A free **certificate of deposit calculator**. Enter your deposit amount, term, and APY to see maturity value and total interest earned, with support for compounding frequency. No sign-up required.
+* **[Cviya.com](https://cviya.com/)** — ATS-friendly resume builder with AI-assisted writing and watermark-free PDF export.
+* **[CarteVisite.io](https://cartevisite.io/)** — Design double-sided business cards in the browser and export print-ready files.
+* **[Nutilz CD Calculator](https://nutilz.com/cd-calculator)** — Certificate of deposit calculator showing maturity value and interest for any compounding frequency.
 
 ---
 
 ## 🎨 Design & Visual Assets
 *Instant generators for branding, color palettes, and icons.*
 
-* **[Arabify.io](https://arabify.io/)** — A free **Arabic calligraphy generator** and logo maker. Create beautiful Islamic art, animated typography, and SVG/PNG brand wordmarks with full harakat (diacritics).
-* **[Khatly.com](https://khatly.com/)** — A browser-based **Arabic calligraphy design studio**. Access 28 traditional and modern Arabic fonts to generate stunning typography with live color controls.
-* **[collage.tools](https://collage.tools/)** — A free **photo collage maker** with smart grid layouts, seamless Instagram carousels, before/after comparison sliders, and freeform moodboards with color-palette extraction.
-* **[Typing Words GIF](https://typingwordsgif.com/)** — A free **typing text GIF maker**. Type words, customize style, and export an animated GIF entirely in the browser with no signup.
+* **[Arabify.io](https://arabify.io/)** — Arabic calligraphy and logo maker with full harakat and animated or SVG/PNG export.
+* **[Khatly.com](https://khatly.com/)** — Arabic calligraphy generator with 28 traditional and modern fonts and live color controls.
+* **[collage.tools](https://collage.tools/)** — Photo collages, Instagram carousels, before/after sliders, and moodboards with palette extraction.
+* **[Typing Words GIF](https://typingwordsgif.com/)** — Make an animated typing-text GIF in the browser.
 * **[Coolors](https://coolors.co/)** — A super-fast color palette generator. Press the spacebar to instantly get beautiful color combinations.
 * **[Color Hunt](https://colorhunt.co/)** — A free and open platform for color inspiration with thousands of trendy hand-picked palettes.
 * **[Lucide](https://lucide.dev/)** — A beautiful, consistent, and open-source icon toolkit.
@@ -66,9 +71,9 @@ Discover hand-picked tools that save time, improve workflows, and help you build
 ## ✍️ Text & Typography
 *Writing assistants and text formatting utilities.*
 
-* **[Arabizi.io](https://arabizi.io/)** — A real-time **Arabizi to Arabic phonetic keyboard**. Type in Latin letters and it instantly converts to perfectly formatted Arabic script with automatic vowels.
+* **[Arabizi.io](https://arabizi.io/)** — Arabic keyboard that converts Latin-script Arabizi into Arabic with automatic vowels.
 * **[WordCounter](https://wordcounter.net/)** — A simple, client-side text editor that counts words and characters as you type.
-* **[DeepL](https://www.deepl.com/translator)** — The world's most accurate and nuanced AI translator.
+* **[DeepL](https://www.deepl.com/translator)** — AI translator known for natural, nuanced translations.
 * **[Hemingway Editor](https://hemingwayapp.com/)** — An app that makes your writing bold and clear by highlighting complex sentences.
 * **[Google Fonts](https://fonts.google.com/)** — A library of free, open-source web fonts.
 
@@ -97,8 +102,8 @@ Discover hand-picked tools that save time, improve workflows, and help you build
 ## 🔒 Security & Encryption
 *Client-side cryptography, hashing, and secrets management.*
 
-* **[encrypt.tools](https://encrypt.tools/)** — A browser-based **cryptography toolkit** with 60+ tools: AES-256, RSA/ECC key generation, SHA/BLAKE hashing, HMAC, PGP, and classical ciphers from Caesar to Enigma.
-* **[apikey.tools](https://apikey.tools/)** — A complete **toolkit for API keys, tokens, and secrets**: key generation, JWT and HMAC debugging, secret scanning, webhook signatures, and `.env` / Kubernetes config output.
+* **[encrypt.tools](https://encrypt.tools/)** — In-browser AES-256, RSA/ECC key generation, SHA/BLAKE hashing, HMAC, PGP, and classical ciphers.
+* **[apikey.tools](https://apikey.tools/)** — Generate API keys and secrets, debug JWT and HMAC, and scan text for leaked secrets.
 * **[CyberChef](https://gchq.github.io/CyberChef/)** — The "cyber Swiss Army knife": a huge, chainable toolbox for encoding, encryption, compression, and data analysis.
 * **[Have I Been Pwned](https://haveibeenpwned.com/)** — Check whether your email or password has appeared in a known data breach.
 
@@ -107,7 +112,7 @@ Discover hand-picked tools that save time, improve workflows, and help you build
 ## 🧪 Data & Testing
 *Mock data, fake APIs, and structured-data tools.*
 
-* **[faker.tools](https://faker.tools/)** — A **synthetic data generator** with 79 tools: realistic names, addresses, Luhn-valid cards and IBANs, plus ready seed scripts for SQL, JSON, CSV and GraphQL, all reproducible from a seed.
+* **[faker.tools](https://faker.tools/)** — Seed-reproducible fake data plus ready seed scripts for SQL, JSON, CSV, and GraphQL.
 * **[Mockaroo](https://www.mockaroo.com/)** — Generate realistic mock datasets and export to CSV, JSON, SQL, and Excel.
 * **[JSONPlaceholder](https://jsonplaceholder.typicode.com/)** — A free fake REST API for testing and prototyping front-end code.
 * **[JSON Crack](https://jsoncrack.com/)** — Visualize JSON, YAML, and CSV as interactive node graphs.
@@ -118,8 +123,8 @@ Discover hand-picked tools that save time, improve workflows, and help you build
 ## 🕐 Time & Date
 *World clocks, converters, and duration calculators.*
 
-* **[worldclock.tools](https://worldclock.tools/)** — Live local time for **34,000+ cities**, a cross-timezone meeting planner, and dozens of converters and timers built on the IANA time zone database.
-* **[duration.tools](https://duration.tools/)** — A set of **time and duration calculators**: work shifts, timesheets, business days, SMPTE timecode, cron schedules, running pace, and sleep cycles.
+* **[worldclock.tools](https://worldclock.tools/)** — Local time for any city, a cross-timezone meeting planner, and time converters.
+* **[duration.tools](https://duration.tools/)** — Calculators for shifts, timesheets, business days, SMPTE timecode, cron, and running pace.
 * **[time.is](https://time.is/)** — Exact current time anywhere, with time-zone detail for any city.
 * **[World Time Buddy](https://www.worldtimebuddy.com/)** — Compare time zones side by side and find meeting times across cities.
 
@@ -128,7 +133,7 @@ Discover hand-picked tools that save time, improve workflows, and help you build
 ## 📄 Files & PDF
 *Split, compress, and convert files in the browser.*
 
-* **[split.tools](https://split.tools/)** — **Split files locally**: slice images into grids, pull pages from PDFs, cut audio on the waveform, and clip video on a timeline. Batch export, nothing uploaded.
+* **[split.tools](https://split.tools/)** — Split images into grids, PDFs by page, and audio or video into clips, without uploading files.
 * **[Squoosh](https://squoosh.app/)** — Compress and convert images with a live before/after comparison, from the Google Chrome team.
 * **[PDF24 Tools](https://tools.pdf24.org/)** — A free suite for merging, splitting, converting, and compressing PDFs.
 * **[Stirling PDF](https://stirlingpdf.io/)** — An open-source, self-hostable toolkit covering 50+ PDF operations.
@@ -138,7 +143,7 @@ Discover hand-picked tools that save time, improve workflows, and help you build
 ## 🔍 SEO & Analytics
 *Tools to measure performance and search engine ranking.*
 
-* **[slug.tools](https://slug.tools/)** — A **URL and slug toolkit**: slug generator, bulk CSV slugifier, UTM campaign builder, URL parser, tracking-parameter cleaner, and SERP snippet preview.
+* **[slug.tools](https://slug.tools/)** — Slug generator, bulk CSV slugifier, UTM builder, URL parser, and SERP snippet preview.
 * **[Google Search Console](https://search.google.com/search-console/about)** — Tools and reports to measure your site's Search traffic and performance.
 * **[PageSpeed Insights](https://pagespeed.web.dev/)** — Analyze your website's performance and Core Web Vitals on mobile and desktop.
 * **[Meta Tags](https://metatags.io/)** — Preview, edit, and generate your website's social media meta tags (Open Graph).
@@ -149,7 +154,7 @@ Discover hand-picked tools that save time, improve workflows, and help you build
 ## 🕌 Islamic Tools
 *Prayer times, Qur'an, and Islamic utilities.*
 
-* **[Falah.io](https://falah.io/)** — A free, open-source **Islamic toolkit** with 15 tools: prayer times, Qibla finder, Hijri calendar, Zakat and inheritance calculators, and a Qur'an explorer — all running in your browser.
+* **[Falah.io](https://falah.io/)** — Open-source Islamic toolkit: prayer times, Qibla, Hijri calendar, Zakat and inheritance calculators, and a Qur'an explorer.
 * **[Aladhan](https://aladhan.com/)** — A free prayer-times and Islamic-calendar service with a well-documented public API.
 * **[Quran.com](https://quran.com/)** — A clean, open-source Qur'an reader with translations, recitations, and word-by-word study.
 * **[IslamicFinder](https://www.islamicfinder.org/)** — Prayer times, Qibla direction, and an Islamic calendar for locations worldwide.
@@ -159,7 +164,7 @@ Discover hand-picked tools that save time, improve workflows, and help you build
 ## 📚 Learning & Education
 *Free resources to learn and level up.*
 
-* **[Jami3a.com](https://jami3a.com/)** — An **education platform** giving students one place to explore university programs, departments, and academic resources.
+* **[Jami3a.com](https://jami3a.com/)** — Explore university programs, departments, and academic resources in one place.
 * **[freeCodeCamp](https://www.freecodecamp.org/)** — Free, full-length coding curricula with hands-on projects and certifications.
 * **[MDN Web Docs](https://developer.mozilla.org/)** — The reference for web standards — HTML, CSS, JavaScript, and browser APIs.
 * **[roadmap.sh](https://roadmap.sh/)** — Community-built learning roadmaps for developer roles and technologies.
@@ -170,23 +175,25 @@ Discover hand-picked tools that save time, improve workflows, and help you build
 ## 🌦️ Weather & Everyday
 *Forecasts and everyday utilities.*
 
-* **[MeteoMaroc.net](https://meteomaroc.net/)** — **Weather forecasts for Morocco** with localized conditions through a fast, mobile-friendly interface.
+* **[MeteoMaroc.net](https://meteomaroc.net/)** — Localized weather forecasts for Moroccan cities.
 * **[Open-Meteo](https://open-meteo.com/)** — A free, open weather API with no key required for non-commercial use.
 * **[Windy](https://www.windy.com/)** — An interactive weather map with wind, rain, temperature, and radar layers.
 
 ---
 
-## 🔗 See Also
-* [Awesome Arabic Tools](https://github.com/abdessamadbettal/awesome-arabic-tools) — Arabic-web-specific tool list.
-* [Awesome Sites Web Utiles](https://github.com/abdessamadbettal/awesome-sites-web-utiles) — French-language equivalent of this list.
+## 🔗 Related lists
+
+* [Awesome Arabic Tools](https://github.com/abdessamadbettal/awesome-arabic-tools) — Tools and libraries built for Arabic and right-to-left text.
+* [Awesome Free Online Tools](https://github.com/abdessamadbettal/awesome-free-online-tools) — Free browser-based tools for everyone.
+* [Awesome Sites Web Utiles](https://github.com/abdessamadbettal/awesome-sites-web-utiles) — French-language list of useful websites.
+* [QR Code Engineering Guide](https://github.com/abdessamadbettal/qr-code-engineering-guide) — How QR matrix generation works, step by step.
 
 ---
 
 ## 🤝 Contributing
 
-Contributions are welcome! If you know an amazing free tool that helps developers, designers, creators, or entrepreneurs (especially tools that require **no signup** and are **client-side**), feel free to open a Pull Request.
+Know a free tool that helps designers, developers, or creators? Read the [contribution guidelines](CONTRIBUTING.md), then open a pull request with **one** tool. Found a dead link or a tool that went paid? [Open an issue](https://github.com/abdessamadbettal/awesome-design-productivity/issues/new).
 
 ## 📄 License
-[![CC0](http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 
-Distributed under the MIT License.
+Distributed under the [MIT License](LICENSE).
