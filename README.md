@@ -60,6 +60,7 @@ Discover hand-picked tools that save time, improve workflows, and help you build
 * **[Color Hunt](https://colorhunt.co/)** — A free and open platform for color inspiration with thousands of trendy hand-picked palettes.
 * **[Lucide](https://lucide.dev/)** — A beautiful, consistent, and open-source icon toolkit.
 * **[SVG Repo](https://www.svgrepo.com/)** — Download over 500,000+ free SVG vectors and icons for commercial use.
+* **[Magic Hour AI Image Editor](https://magichour.ai/products/ai-image-editor)** — A free browser-based **AI image editor** with no signup or watermark required to try. Remove objects, swap backgrounds, and restyle images with prompts.
 
 ---
 
