@@ -65,6 +65,7 @@ Every entry is reviewed against the [inclusion rules](CONTRIBUTING.md#what-gets-
 * **[Color Hunt](https://colorhunt.co/)** — A free and open platform for color inspiration with thousands of trendy hand-picked palettes.
 * **[Lucide](https://lucide.dev/)** — A beautiful, consistent, and open-source icon toolkit.
 * **[SVG Repo](https://www.svgrepo.com/)** — Download over 500,000+ free SVG vectors and icons for commercial use.
+* **[TryToolz Color Picker](https://trytoolz.com/color-picker/)** — Pick colors visually or from an image and copy HEX, RGB, HSL, HSV, or CMYK codes, free with no sign-up.
 
 ---
 
