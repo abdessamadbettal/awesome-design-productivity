@@ -95,6 +95,7 @@ Every entry is reviewed against the [inclusion rules](CONTRIBUTING.md#what-gets-
 * **[Unsplash](https://unsplash.com/)** — The internet's source of freely-usable images, powered by creators everywhere.
 * **[Pexels](https://www.pexels.com/)** — The best free stock photos, royalty-free images & videos shared by creators.
 * **[Storyset](https://storyset.com/)** — Awesome free customizable illustrations for your next project.
+* **[PencilTale](https://penciltale.in/)** - Free hand-drawn colored-pencil illustrations for websites, recolorable to your brand colors, no attribution.
 * **[Remove.bg](https://www.remove.bg/)** — Remove image backgrounds automatically and for free.
 
 ---
