@@ -135,6 +135,7 @@ Every entry is reviewed against the [inclusion rules](CONTRIBUTING.md#what-gets-
 
 * **[split.tools](https://split.tools/)** — Split images into grids, PDFs by page, and audio or video into clips, without uploading files.
 * **[Squoosh](https://squoosh.app/)** — Compress and convert images with a live before/after comparison, from the Google Chrome team.
+* **[Quick Image Kit](https://quickimagekit.com/compress-image?utm_source=github&utm_medium=awesome_list&utm_campaign=design_productivity)** — Compress, resize, convert and crop images locally in the browser, with exact-KB presets and a GATE 2027 photo/signature workflow; source files never leave the device.
 * **[PDF24 Tools](https://tools.pdf24.org/)** — A free suite for merging, splitting, converting, and compressing PDFs.
 * **[Stirling PDF](https://stirlingpdf.io/)** — An open-source, self-hostable toolkit covering 50+ PDF operations.
 
