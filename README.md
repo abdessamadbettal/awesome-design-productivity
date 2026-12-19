@@ -137,6 +137,7 @@ Every entry is reviewed against the [inclusion rules](CONTRIBUTING.md#what-gets-
 * **[Squoosh](https://squoosh.app/)** — Compress and convert images with a live before/after comparison, from the Google Chrome team.
 * **[PDF24 Tools](https://tools.pdf24.org/)** — A free suite for merging, splitting, converting, and compressing PDFs.
 * **[Stirling PDF](https://stirlingpdf.io/)** — An open-source, self-hostable toolkit covering 50+ PDF operations.
+* **[ReadHandwriting](https://readhandwriting.com/)** — Convert multi-page handwritten drafts and scanned PDFs into ordered editable Word (.docx) files with side-by-side `[unclear]` proofreading (free Page 1 preview).
 
 ---
 
