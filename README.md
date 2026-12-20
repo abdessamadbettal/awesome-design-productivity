@@ -85,6 +85,7 @@ Every entry is reviewed against the [inclusion rules](CONTRIBUTING.md#what-gets-
 * **[ChatGPT](https://chat.openai.com/)** — OpenAI's conversational AI model for coding, writing, and brainstorming.
 * **[Claude](https://claude.ai/)** — Anthropic's AI assistant, excellent for analyzing large documents and writing natural text.
 * **[Perplexity](https://www.perplexity.ai/)** — An AI search engine that provides cited answers and real-time web research.
+* **[ReMynd](https://remyndai.com/)** — macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 * **[v0.dev](https://v0.dev/)** — Vercel's generative UI system that creates React components from text prompts.
 
 ---
