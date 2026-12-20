@@ -117,6 +117,7 @@ Every entry is reviewed against the [inclusion rules](CONTRIBUTING.md#what-gets-
 * **[JSONPlaceholder](https://jsonplaceholder.typicode.com/)** — A free fake REST API for testing and prototyping front-end code.
 * **[JSON Crack](https://jsoncrack.com/)** — Visualize JSON, YAML, and CSV as interactive node graphs.
 * **[Hoppscotch](https://hoppscotch.io/)** — An open-source, in-browser API client for REST, GraphQL, and WebSocket requests.
+* **[BestJSON Diff](https://bestjson.com/json-diff)** — Compare JSON structures with array-order rules and ignored paths, locally in your browser.
 
 ---
 
