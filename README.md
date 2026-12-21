@@ -135,6 +135,7 @@ Every entry is reviewed against the [inclusion rules](CONTRIBUTING.md#what-gets-
 
 * **[split.tools](https://split.tools/)** — Split images into grids, PDFs by page, and audio or video into clips, without uploading files.
 * **[Squoosh](https://squoosh.app/)** — Compress and convert images with a live before/after comparison, from the Google Chrome team.
+* **[Offline GIF Editor](https://offlinegifeditor.com/)** — A free, zero-upload **browser GIF compressor, frame inspector & alpha studio** with 35 local tools and no watermarks.
 * **[PDF24 Tools](https://tools.pdf24.org/)** — A free suite for merging, splitting, converting, and compressing PDFs.
 * **[Stirling PDF](https://stirlingpdf.io/)** — An open-source, self-hostable toolkit covering 50+ PDF operations.
 
