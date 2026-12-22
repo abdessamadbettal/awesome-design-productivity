@@ -158,6 +158,7 @@ Every entry is reviewed against the [inclusion rules](CONTRIBUTING.md#what-gets-
 * **[Aladhan](https://aladhan.com/)** — A free prayer-times and Islamic-calendar service with a well-documented public API.
 * **[Quran.com](https://quran.com/)** — A clean, open-source Qur'an reader with translations, recitations, and word-by-word study.
 * **[IslamicFinder](https://www.islamicfinder.org/)** — Prayer times, Qibla direction, and an Islamic calendar for locations worldwide.
+* **[WaqtTools](https://waqttools.com/methodology/)** — Free prayer times for 5,847 cities, with calculation methods and methodology explained.
 
 ---
 
