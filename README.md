@@ -86,6 +86,7 @@ Every entry is reviewed against the [inclusion rules](CONTRIBUTING.md#what-gets-
 * **[Claude](https://claude.ai/)** — Anthropic's AI assistant, excellent for analyzing large documents and writing natural text.
 * **[Perplexity](https://www.perplexity.ai/)** — An AI search engine that provides cited answers and real-time web research.
 * **[v0.dev](https://v0.dev/)** — Vercel's generative UI system that creates React components from text prompts.
+* **[AiBOX](https://aibox.im/)** — Portable single-file installer for Windows and macOS that downloads, verifies, and configures 48 desktop AI apps.
 
 ---
 
