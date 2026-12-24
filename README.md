@@ -51,6 +51,7 @@ Every entry is reviewed against the [inclusion rules](CONTRIBUTING.md#what-gets-
 * **[Cviya.com](https://cviya.com/)** — ATS-friendly resume builder with AI-assisted writing and watermark-free PDF export.
 * **[CarteVisite.io](https://cartevisite.io/)** — Design double-sided business cards in the browser and export print-ready files.
 * **[Nutilz CD Calculator](https://nutilz.com/cd-calculator)** — Certificate of deposit calculator showing maturity value and interest for any compounding frequency.
+* **[Stripe Fee Calculator](https://plandalf.com/tools/stripe-fee-calculator)** — Shows the Stripe fee on a payment, or what to charge to receive a set amount.
 
 ---
 
