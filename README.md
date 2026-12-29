@@ -42,6 +42,7 @@ Every entry is reviewed against the [inclusion rules](CONTRIBUTING.md#what-gets-
 * **[Transform.tools](https://transform.tools/)** — Convert between dozens of programming formats (JSON to TS, SVG to JSX, etc.).
 * **[Can I Use](https://caniuse.com/)** — Up-to-date browser support tables for front-end web technologies.
 * **[Responsively App](https://responsively.app/)** — A must-have dev tool for responsive web development across multiple device sizes simultaneously.
+* **[FruitNBites Base64 Encode / Decode](https://tools.fruitnbites.com/text-tools/base64-encode-decode/)** — Encode text to Base64 and decode it back in your browser, free with no sign-up.
 
 ---
 
