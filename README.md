@@ -88,6 +88,7 @@ Every entry is reviewed against the [inclusion rules](CONTRIBUTING.md#what-gets-
 * **[v0.dev](https://v0.dev/)** — Vercel's generative UI system that creates React components from text prompts.
 
 ---
+* [Alook](https://alook.ai/chatgpt-group-chat) — Open-source (Apache-2.0) multiplayer AI team chat for teams, clients & local coding agents with unlimited members and zero per-seat pricing.
 
 ## 🖼️ Free Stock Images
 *High-quality, royalty-free photography and illustrations.*
