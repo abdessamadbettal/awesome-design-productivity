@@ -44,6 +44,7 @@ Every entry is reviewed against the [inclusion rules](CONTRIBUTING.md#what-gets-
 * **[Responsively App](https://responsively.app/)** — A must-have dev tool for responsive web development across multiple device sizes simultaneously.
 
 ---
+* [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with embeddable widgets and RSS.
 
 ## 💼 Career & Business
 *Tools for personal branding and professional networking.*
