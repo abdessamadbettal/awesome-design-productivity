@@ -68,6 +68,8 @@ Every entry is reviewed against the [inclusion rules](CONTRIBUTING.md#what-gets-
 * **[SEGV Piano](https://segvpiano.com/)** — Turn a picture or MIDI file into falling piano notes, play it in the browser, and save it as a video.
 
 ---
+* **[Offline GIF Editor](https://offlinegifeditor.com/)** — A 100% browser-local **animated GIF studio** to crop, compress (Discord 256 KB & Slack 128 KiB presets), remove backgrounds, merge, blur, and export GIF/WebP/APNG/MP4 with zero server uploads and zero watermarks.
+
 
 ## ✍️ Text & Typography
 *Writing assistants and text formatting utilities.*
