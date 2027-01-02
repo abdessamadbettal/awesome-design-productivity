@@ -53,6 +53,7 @@ Every entry is reviewed against the [inclusion rules](CONTRIBUTING.md#what-gets-
 * **[Nutilz CD Calculator](https://nutilz.com/cd-calculator)** — Certificate of deposit calculator showing maturity value and interest for any compounding frequency.
 
 ---
+* **[Whatnot Fee Calculator](https://whatnot-fee-calculator-fawn.vercel.app/)** — Free Whatnot seller fee calculator by category and four-week sales tier (8% Standard in most categories, 4% Coins, falling to 6.50%/3.50% at Tier 6) plus 2.9% + $0.30 processing on the buyer total; a $10 sale with $4.99 buyer-paid shipping keeps $8.47. No sign-up. Disclosure: my own tool, no affiliate/referral arrangement.
 
 ## 🎨 Design & Visual Assets
 *Instant generators for branding, color palettes, and icons.*
